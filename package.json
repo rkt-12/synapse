@@ -1,0 +1,28 @@
+{
+  "name": "synapse",
+  "version": "2.0.0",
+  "description": "AI CLIs as a coordinated team — roles assigned, skills injected, building one project in parallel over a shared MCP bus.",
+  "bin": {
+    "synapse": "./bin/synapse.js"
+  },
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "dev": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "chalk": "^4.1.2",
+    "cli-table3": "^0.6.5",
+    "figlet": "^1.11.0",
+    "inquirer": "^8.2.7",
+    "ora": "^5.4.1",
+    "tsx": "^4.0.0",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/figlet": "^1.7.0",
+    "@types/inquirer": "^9.0.9",
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}
